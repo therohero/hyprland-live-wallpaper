@@ -1,0 +1,21 @@
+singleton Theme 1.0 Theme.qml
+singleton SystemStats 1.0 SystemStats.qml
+Bar 1.0 Bar.qml
+PowerMenu 1.0 PowerMenu.qml
+Launcher 1.0 Launcher.qml
+Notifications 1.0 Notifications.qml
+singleton RainState 1.0 RainState.qml
+CityPicker 1.0 CityPicker.qml
+CitySearch 1.0 CitySearch.qml
+WeatherMenu 1.0 WeatherMenu.qml
+DesktopIcons 1.0 DesktopIcons.qml
+Desktop 1.0 Desktop.qml
+Scene 1.0 Scene.qml
+singleton SceneState 1.0 SceneState.qml
+MusicStar 1.0 MusicStar.qml
+HoverPopup 1.0 HoverPopup.qml
+singleton BarStyle 1.0 BarStyle.qml
+RamInfo 1.0 RamInfo.qml
+LyricsTree 1.0 LyricsTree.qml
+Ambience 1.0 Ambience.qml
+ThemedCard 1.0 ThemedCard.qml
